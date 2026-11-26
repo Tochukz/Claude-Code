@@ -1,0 +1,61 @@
+# Claude Code Beginner Crash Course: Claude Code In a Day
+__By Eden Marco on Udemy__   
+
+### Course Resources
+__Course Useful Links:__  
+* [Claude Code Official Documentation](https://code.claude.com/docs/en/overview)
+* [Course Discord Server](https://discord.gg/GrbzSbnvFX)
+* [Course Github Repository](https://github.com/emarco177/claude-code-crash-course)
+* [Model Context Protocol (MCP) Official Documentation](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
+* [Cursor MCP Official Documentation](https://cursor.com/docs)  
+
+### Section 2: Context Engineering
+__Starting a Claude project__  
+1. Create you application project e.g NextJS project
+```
+$ npx create-next-app@latest
+```
+2. Run claude `/init` command to intialize claude code for the project
+```
+/init
+```
+This will skim the files in the project and start generating reflections for the project.  
+Then it will create a `Claude.md` file to store context about the project.   
+You can run `/init` command again and again as the project progresses and become more advanced.  
+3. Add the playright MCP using claude CLI
+```
+$ claude mcp add playwright npx @playwright/mcp@latest -s user
+```
+You may add `-s user` flag for user scope so that it work for every instance of Claude code you open.
+See [GitHub playwright-mcp](https://github.com/microsoft/playwright-mcp) and got to the Claude Code section.  
+After that run the `/mcp` command on you claude CLI
+```
+$ claude
+> /mcp
+```
+4. Run a prompt on claude CLI prompt
+```
+$ claude
+> open browser tochukwu.co.za
+```
+Claude code should fire up the browser and open the website tochukwu.co.za
+
+__Cursor Directory__  
+A [cursor directory](https://cursor.directory/) is where we can find cursor roles.  
+Cursor roles are a way we can provide extra content to cursor by providing it with some markdown with persona or AI coding assistant.  
+Cursor directory can be use for claude code.  
+
+__Plan mode__  
+Use the plan mode to do readonly work, plan and research
+__Resources__
+* [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
+
+
+### Useful Slash Commands
+Slash Commands | Use
+---------------|-------
+`/init `       | Generate or update Claude.md file in a project
+`/mcp `        | List available MCPs configures in you Claude installation
+`/security-review` | Security review
+`/code-review` | Code review
+`/plan`        | Enable plan mode
