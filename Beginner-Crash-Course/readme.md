@@ -9,7 +9,9 @@ __Course Useful Links:__
 * [Model Context Protocol (MCP) Official Documentation](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
 * [Cursor MCP Official Documentation](https://cursor.com/docs)  
 
-### Section 2: Context Engineering
+## Section 2: Context Engineering
+
+## Section 3: The GIST of Claude Code
 __Starting a Claude project__  
 1. Create you application project e.g NextJS project
 ```
@@ -55,7 +57,15 @@ __Resources__
 Slash Commands | Use
 ---------------|-------
 `/init `       | Generate or update Claude.md file in a project
-`/mcp `        | List available MCPs configures in you Claude installation
+`/mcp `        | List and manage MCPs servers configures for you installation
 `/security-review` | Security review
 `/code-review` | Code review
 `/plan`        | Enable plan mode
+`/clear`       | Clear history and context
+`/compact`     | Clear history but keep context summary
+`/list-agents` | List subagent and teammates
+`/config`      | The Claude code settings
+`/hooks`       | View hooks
+
+
+## Section 4: Getting Started with Claude Code - A tour of essential commands
