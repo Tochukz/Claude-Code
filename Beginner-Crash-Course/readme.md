@@ -68,4 +68,11 @@ Slash Commands | Use
 `/hooks`       | View hooks
 
 
-## Section 4: Getting Started with Claude Code - A tour of essential commands
+## Section 4: Getting Started with Claude Code - A Tour of Essential Commands
+__Setting up Hook__  
+1. Setup a Python virtual environment
+```
+$ mkdir hook-setup
+$ cd hook-setup
+$ uv init
+```
