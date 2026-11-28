@@ -49,6 +49,7 @@ Cursor directory can be use for claude code.
 
 __Plan mode__  
 Use the plan mode to do readonly work, plan and research
+
 __Resources__
 * [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
 
@@ -56,7 +57,7 @@ __Resources__
 ### Useful Slash Commands
 Slash Commands | Use
 ---------------|-------
-`/init `       | Generate or update Claude.md file in a project
+`/init `       | Generate or memory file, (`Claude.md`) in the project
 `/mcp `        | List and manage MCPs servers configures for you installation
 `/security-review` | Security review
 `/code-review` | Code review
@@ -66,6 +67,8 @@ Slash Commands | Use
 `/list-agents` | List subagent and teammates
 `/config`      | The Claude code settings
 `/hooks`       | View hooks
+`/memory`      | To list Claude's  memories index and files
+`/rewind`      | Restore earlier code, conversation, or both
 
 
 ## Section 4: Getting Started with Claude Code - A Tour of Essential Commands
@@ -76,3 +79,10 @@ $ mkdir hook-setup
 $ cd hook-setup
 $ uv init
 ```
+
+__Claude Memory__  
+Claude memory is the `CLAUDE.md` file that is used as base context for you `claude` operations.  
+There are three primary places where memory files are stored
+1. Project memory - `./CLAUDE.md` in your project
+2. Project memory (local) - Gitignored `./CLAUDE.local.md` in your project
+3. User memory - in home directory `~/.claude/CLAUDE.MD`
